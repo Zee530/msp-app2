@@ -5,11 +5,11 @@
         "id": 21,
         "title": "One Piece",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1244\/138851.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1244\/138851l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1244\/138851.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1244\/138851l.webp"
         },
         "mean": 8.72,
-        "num_list_users": 2750548,
+        "num_list_users": 2752054,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -28,7 +28,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/7\/75199l.jpg"
         },
         "mean": 8.18,
-        "num_list_users": 383948,
+        "num_list_users": 384071,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -46,8 +46,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1065\/158884.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1065\/158884l.jpg"
         },
-        "mean": 9.02,
-        "num_list_users": 262124,
+        "mean": 9.01,
+        "num_list_users": 264065,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -66,7 +66,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1028\/160277l.jpg"
         },
         "mean": 8.59,
-        "num_list_users": 240461,
+        "num_list_users": 244173,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -84,8 +84,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1431\/160542.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1431\/160542l.jpg"
         },
-        "mean": 8.12,
-        "num_list_users": 231921,
+        "mean": 8.11,
+        "num_list_users": 236015,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 10,
@@ -100,11 +100,11 @@
         "id": 61967,
         "title": "Black Clover 2nd Season",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1857\/160133.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1857\/160133l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1857\/160133.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1857\/160133l.webp"
         },
         "mean": 8.89,
-        "num_list_users": 187167,
+        "num_list_users": 190073,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -122,8 +122,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1725\/160874.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1725\/160874l.jpg"
         },
-        "mean": 7.5,
-        "num_list_users": 121296,
+        "mean": 7.48,
+        "num_list_users": 122227,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -142,7 +142,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1322\/158711l.jpg"
         },
         "mean": 6.8,
-        "num_list_users": 114191,
+        "num_list_users": 115434,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 26,
@@ -157,11 +157,11 @@
         "id": 61323,
         "title": "Ao no Hako Season 2",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1990\/160267.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1990\/160267l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1990\/160267.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1990\/160267l.webp"
         },
-        "mean": 8.22,
-        "num_list_users": 111576,
+        "mean": 8.25,
+        "num_list_users": 113211,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -176,11 +176,30 @@
         "id": 63293,
         "title": "Hotaru no Yomeiri",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1172\/159893.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1172\/159893l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1172\/159893.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1172\/159893l.jpg"
         },
-        "mean": 7.75,
-        "num_list_users": 105849,
+        "mean": 7.73,
+        "num_list_users": 109963,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 61578,
+        "title": "Seitokai ni mo Ana wa Aru!",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1877\/160134.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1877\/160134l.jpg"
+        },
+        "mean": 7.81,
+        "num_list_users": 99166,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -199,7 +218,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/10\/59897l.jpg"
         },
         "mean": 7.83,
-        "num_list_users": 96163,
+        "num_list_users": 96212,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -211,14 +230,14 @@
     },
     {
       "node": {
-        "id": 61578,
-        "title": "Seitokai ni mo Ana wa Aru!",
+        "id": 64340,
+        "title": "Tempal: Item no Chikara",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1877\/160134.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1877\/160134l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1386\/160022.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1386\/160022l.jpg"
         },
-        "mean": 7.8,
-        "num_list_users": 94916,
+        "mean": 7.7,
+        "num_list_users": 92998,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -237,29 +256,10 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1321\/159720l.jpg"
         },
         "mean": 7.82,
-        "num_list_users": 90069,
+        "num_list_users": 91086,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64340,
-        "title": "Tempal: Item no Chikara",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1386\/160022.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1386\/160022l.jpg"
-        },
-        "mean": 7.67,
-        "num_list_users": 86548,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -274,11 +274,30 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1963\/159754.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1963\/159754l.jpg"
         },
-        "mean": 8.37,
-        "num_list_users": 81528,
+        "mean": 8.42,
+        "num_list_users": 83582,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64459,
+        "title": "Fool Night",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/160885.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/160885l.jpg"
+        },
+        "mean": 8.35,
+        "num_list_users": 79429,
+        "media_type": "ona",
+        "status": "finished_airing",
+        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -293,8 +312,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1444\/156382.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1444\/156382l.jpg"
         },
-        "mean": 7.41,
-        "num_list_users": 77328,
+        "mean": 7.45,
+        "num_list_users": 77648,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -312,8 +331,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1963\/160339.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1963\/160339l.jpg"
         },
-        "mean": 7.36,
-        "num_list_users": 73294,
+        "mean": 7.35,
+        "num_list_users": 76708,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -331,7 +350,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1751\/160650.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1751\/160650l.jpg"
         },
-        "num_list_users": 70973,
+        "num_list_users": 71336,
         "media_type": "movie",
         "status": "not_yet_aired",
         "num_episodes": 1,
@@ -349,8 +368,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1414\/160406.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1414\/160406l.jpg"
         },
-        "mean": 6.85,
-        "num_list_users": 69124,
+        "mean": 6.82,
+        "num_list_users": 69501,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
@@ -368,8 +387,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1165\/160033.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1165\/160033l.jpg"
         },
-        "mean": 7.71,
-        "num_list_users": 66585,
+        "mean": 7.73,
+        "num_list_users": 69157,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -387,8 +406,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1740\/160052.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1740\/160052l.jpg"
         },
-        "mean": 6.95,
-        "num_list_users": 64578,
+        "mean": 6.94,
+        "num_list_users": 65312,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -403,32 +422,13 @@
         "id": 60601,
         "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1533\/159859.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1533\/159859l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1533\/159859.webp",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1533\/159859l.webp"
         },
-        "mean": 7.35,
-        "num_list_users": 63058,
+        "mean": 7.34,
+        "num_list_users": 63817,
         "media_type": "tv",
         "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64459,
-        "title": "Fool Night",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/160885.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/160885l.jpg"
-        },
-        "mean": 8.37,
-        "num_list_users": 60094,
-        "media_type": "ona",
-        "status": "finished_airing",
         "num_episodes": 12,
         "start_season": {
           "year": 2026,
@@ -444,8 +444,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1286\/159781.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1286\/159781l.jpg"
         },
-        "mean": 8.37,
-        "num_list_users": 58387,
+        "mean": 8.45,
+        "num_list_users": 58874,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -463,8 +463,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1624\/159991.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1624\/159991l.jpg"
         },
-        "mean": 8.11,
-        "num_list_users": 57461,
+        "mean": 8.1,
+        "num_list_users": 58194,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -483,29 +483,10 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1295\/158726l.jpg"
         },
         "mean": 8.32,
-        "num_list_users": 55404,
+        "num_list_users": 56247,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 50668,
-        "title": "Mahoutsukai no Yoru",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1403\/159274.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1403\/159274l.jpg"
-        },
-        "mean": 7.22,
-        "num_list_users": 50753,
-        "media_type": "movie",
-        "status": "finished_airing",
-        "num_episodes": 1,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -520,11 +501,30 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1000\/159223.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1000\/159223l.jpg"
         },
-        "mean": 7.38,
-        "num_list_users": 49499,
+        "mean": 7.36,
+        "num_list_users": 51495,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 25,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 50668,
+        "title": "Mahoutsukai no Yoru",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1403\/159274.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1403\/159274l.jpg"
+        },
+        "mean": 7.3,
+        "num_list_users": 51052,
+        "media_type": "movie",
+        "status": "finished_airing",
+        "num_episodes": 1,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -540,7 +540,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1559\/159496l.jpg"
         },
         "mean": 8.45,
-        "num_list_users": 46184,
+        "num_list_users": 46563,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 12,
@@ -558,46 +558,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1689\/160128.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1689\/160128l.jpg"
         },
-        "mean": 7.5,
-        "num_list_users": 45523,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 53876,
-        "title": "Pokemon (2023)",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1703\/137216.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1703\/137216l.jpg"
-        },
-        "mean": 7.38,
-        "num_list_users": 44254,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 162,
-        "start_season": {
-          "year": 2023,
-          "season": "spring"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 63801,
-        "title": "Ranma \u00bd (2024) 3rd Season",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1939\/159199.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1939\/159199l.jpg"
-        },
-        "mean": 7.87,
-        "num_list_users": 43918,
+        "mean": 7.52,
+        "num_list_users": 46346,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -616,10 +578,67 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1889\/160053l.jpg"
         },
         "mean": 6.8,
-        "num_list_users": 43204,
+        "num_list_users": 44558,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 63801,
+        "title": "Ranma \u00bd (2024) 3rd Season",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1939\/159199.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1939\/159199l.jpg"
+        },
+        "mean": 7.87,
+        "num_list_users": 44466,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 53876,
+        "title": "Pokemon (2023)",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1703\/137216.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1703\/137216l.jpg"
+        },
+        "mean": 7.38,
+        "num_list_users": 44301,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 162,
+        "start_season": {
+          "year": 2023,
+          "season": "spring"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 59787,
+        "title": "Romelia Senki",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1208\/160008.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1208\/160008l.jpg"
+        },
+        "mean": 7.4,
+        "num_list_users": 41022,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -634,8 +653,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1666\/160106.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1666\/160106l.jpg"
         },
-        "mean": 6.84,
-        "num_list_users": 39093,
+        "mean": 6.82,
+        "num_list_users": 40192,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
@@ -653,27 +672,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1332\/160147.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1332\/160147l.jpg"
         },
-        "mean": 7.27,
-        "num_list_users": 38877,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 59787,
-        "title": "Romelia Senki",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1208\/160008.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1208\/160008l.jpg"
-        },
-        "mean": 7.38,
-        "num_list_users": 38522,
+        "mean": 7.26,
+        "num_list_users": 39572,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -688,11 +688,11 @@
         "id": 62922,
         "title": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1498\/159735.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1498\/159735l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1498\/159735.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1498\/159735l.jpg"
         },
-        "mean": 6.24,
-        "num_list_users": 37593,
+        "mean": 6.23,
+        "num_list_users": 38776,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -710,8 +710,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1160\/160129.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1160\/160129l.jpg"
         },
-        "mean": 6.54,
-        "num_list_users": 36911,
+        "mean": 6.51,
+        "num_list_users": 37611,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -726,11 +726,11 @@
         "id": 64254,
         "title": "Hyouken no Majutsushi ga Sekai wo Suberu II",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1190\/159644.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1190\/159644l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1190\/159644.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1190\/159644l.jpg"
         },
-        "mean": 6.38,
-        "num_list_users": 36900,
+        "mean": 6.36,
+        "num_list_users": 37476,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -748,8 +748,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1000\/160405.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1000\/160405l.jpg"
         },
-        "mean": 6.76,
-        "num_list_users": 36569,
+        "mean": 6.74,
+        "num_list_users": 37048,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -768,29 +768,10 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1800\/161295l.jpg"
         },
         "mean": 7.03,
-        "num_list_users": 36170,
+        "num_list_users": 36896,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 58518,
-        "title": "Sasaki to Pii-chan Season 2",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1655\/159979.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1655\/159979l.jpg"
-        },
-        "mean": 7.18,
-        "num_list_users": 36094,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -806,7 +787,26 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1928\/160253l.jpg"
         },
         "mean": 6.97,
-        "num_list_users": 35495,
+        "num_list_users": 36520,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 58518,
+        "title": "Sasaki to Pii-chan Season 2",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1655\/159979.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1655\/159979l.jpg"
+        },
+        "mean": 7.16,
+        "num_list_users": 36489,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -824,27 +824,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1531\/159988.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1531\/159988l.jpg"
         },
-        "mean": 7.38,
-        "num_list_users": 34985,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 11,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 62484,
-        "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1903\/159669.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1903\/159669l.jpg"
-        },
-        "mean": 7.59,
-        "num_list_users": 33824,
+        "mean": 7.37,
+        "num_list_users": 35898,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 11,
@@ -863,7 +844,45 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1016\/159863l.jpg"
         },
         "mean": 6.51,
-        "num_list_users": 33612,
+        "num_list_users": 35033,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 62484,
+        "title": "Chitose-kun wa Ramune Bin no Naka Part 2",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1903\/159669.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1903\/159669l.jpg"
+        },
+        "mean": 7.57,
+        "num_list_users": 34273,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 11,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64084,
+        "title": "Sekai Saikyou no Majo, Hajimemashita",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1341\/159753.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1341\/159753l.jpg"
+        },
+        "mean": 7.07,
+        "num_list_users": 34114,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -881,27 +900,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1760\/159941.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1760\/159941l.jpg"
         },
-        "mean": 6.55,
-        "num_list_users": 32999,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64084,
-        "title": "Sekai Saikyou no Majo, Hajimemashita",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1341\/159753.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1341\/159753l.jpg"
-        },
-        "mean": 7.07,
-        "num_list_users": 32966,
+        "mean": 6.52,
+        "num_list_users": 33921,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -919,8 +919,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1299\/159977.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1299\/159977l.jpg"
         },
-        "mean": 6.85,
-        "num_list_users": 30065,
+        "mean": 6.84,
+        "num_list_users": 30706,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -938,8 +938,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1783\/121944.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1783\/121944l.jpg"
         },
-        "mean": 8.63,
-        "num_list_users": 29140,
+        "mean": 8.64,
+        "num_list_users": 29346,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -957,8 +957,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1732\/159886.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1732\/159886l.jpg"
         },
-        "mean": 6.82,
-        "num_list_users": 28206,
+        "mean": 6.8,
+        "num_list_users": 28850,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -977,7 +977,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1474\/160261l.jpg"
         },
         "mean": 7.1,
-        "num_list_users": 26103,
+        "num_list_users": 26451,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 24,
@@ -995,33 +995,14 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1460\/153740.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1460\/153740l.jpg"
         },
-        "mean": 7.57,
-        "num_list_users": 25737,
+        "mean": 7.56,
+        "num_list_users": 25937,
         "media_type": "tv_special",
         "status": "finished_airing",
         "num_episodes": 3,
         "start_season": {
           "year": 2026,
           "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 8687,
-        "title": "Doraemon (2005)",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/6\/23935.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/6\/23935l.jpg"
-        },
-        "mean": 7.79,
-        "num_list_users": 24132,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2005,
-          "season": "spring"
         }
       }
     },
@@ -1034,7 +1015,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1357\/159860l.jpg"
         },
         "mean": 6.85,
-        "num_list_users": 24029,
+        "num_list_users": 24687,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1052,8 +1033,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1478\/160268.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1478\/160268l.jpg"
         },
-        "mean": 7.16,
-        "num_list_users": 23891,
+        "mean": 7.15,
+        "num_list_users": 24349,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1065,14 +1046,33 @@
     },
     {
       "node": {
+        "id": 8687,
+        "title": "Doraemon (2005)",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/6\/23935.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/6\/23935l.jpg"
+        },
+        "mean": 7.79,
+        "num_list_users": 24171,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2005,
+          "season": "spring"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 64503,
         "title": "Yozakura-san Chi no Daisakusen 2nd Season Part 2",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1807\/160135.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1807\/160135l.jpg"
         },
-        "mean": 7.48,
-        "num_list_users": 22572,
+        "mean": 7.47,
+        "num_list_users": 22879,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1090,10 +1090,29 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1484\/161413.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1484\/161413l.jpg"
         },
-        "num_list_users": 22456,
+        "num_list_users": 22642,
         "media_type": "tv_special",
         "status": "not_yet_aired",
         "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 62524,
+        "title": "#Zombie Sagashitemasu",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1521\/161430.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1521\/161430l.jpg"
+        },
+        "mean": 6.6,
+        "num_list_users": 22069,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1109,7 +1128,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1158\/158138l.jpg"
         },
         "mean": 5.65,
-        "num_list_users": 21806,
+        "num_list_users": 21926,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 24,
@@ -1121,33 +1140,14 @@
     },
     {
       "node": {
-        "id": 62524,
-        "title": "#Zombie Sagashitemasu",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1521\/161430.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1521\/161430l.jpg"
-        },
-        "mean": 6.6,
-        "num_list_users": 21556,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
         "id": 59217,
         "title": "Grotesqqque",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1865\/158895.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1865\/158895l.jpg"
         },
-        "mean": 7.16,
-        "num_list_users": 16263,
+        "mean": 7.23,
+        "num_list_users": 16884,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 3,
@@ -1165,8 +1165,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1195\/160543.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1195\/160543l.jpg"
         },
-        "mean": 6.24,
-        "num_list_users": 15420,
+        "mean": 6.26,
+        "num_list_users": 15717,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1184,8 +1184,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1928\/159811.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1928\/159811l.jpg"
         },
-        "mean": 7.26,
-        "num_list_users": 15326,
+        "mean": 7.28,
+        "num_list_users": 15361,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -1203,8 +1203,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1518\/160127.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1518\/160127l.jpg"
         },
-        "mean": 6.6,
-        "num_list_users": 15196,
+        "mean": 6.61,
+        "num_list_users": 15352,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1222,8 +1222,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1551\/158889.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1551\/158889l.jpg"
         },
-        "mean": 6.33,
-        "num_list_users": 14618,
+        "mean": 6.25,
+        "num_list_users": 15215,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1238,11 +1238,11 @@
         "id": 63423,
         "title": "Doko yori mo Tooi Basho ni Iru Kimi e",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1860\/159108.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1860\/159108l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1860\/159108.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1860\/159108l.jpg"
         },
         "mean": 7.29,
-        "num_list_users": 13766,
+        "num_list_users": 13861,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -1260,8 +1260,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1322\/159256.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1322\/159256l.jpg"
         },
-        "mean": 6.58,
-        "num_list_users": 13547,
+        "mean": 6.59,
+        "num_list_users": 13855,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1280,7 +1280,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1419\/126374l.jpg"
         },
         "mean": 8.52,
-        "num_list_users": 13165,
+        "num_list_users": 13196,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 219,
@@ -1293,12 +1293,13 @@
     {
       "node": {
         "id": 64266,
-        "title": "Takopii no Genzai Movie: Arigatou, Mata Ashita",
+        "title": "Takopii no Genzai: Arigatou, Mata Ashita",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1691\/160653.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1691\/160653l.jpg"
         },
-        "num_list_users": 12904,
+        "mean": 7.16,
+        "num_list_users": 13000,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -1316,8 +1317,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1579\/160352.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1579\/160352l.jpg"
         },
-        "mean": 6.35,
-        "num_list_users": 12732,
+        "mean": 6.31,
+        "num_list_users": 12888,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 23,
@@ -1332,33 +1333,14 @@
         "id": 62696,
         "title": "Choujun! Choujou-senpai",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1874\/160335.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1874\/160335l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1874\/160335.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1874\/160335l.jpg"
         },
-        "mean": 6.72,
-        "num_list_users": 12547,
+        "mean": 6.71,
+        "num_list_users": 12761,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 63753,
-        "title": "Kanata kara",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1238\/159816.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1238\/159816l.jpg"
-        },
-        "mean": 6.43,
-        "num_list_users": 11467,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1373,11 +1355,30 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1678\/160198.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1678\/160198l.jpg"
         },
-        "mean": 6.48,
-        "num_list_users": 11422,
+        "mean": 6.5,
+        "num_list_users": 11617,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 20,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 63753,
+        "title": "Kanata kara",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1238\/159816.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1238\/159816l.jpg"
+        },
+        "mean": 6.44,
+        "num_list_users": 11605,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1393,7 +1394,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1296\/159929l.jpg"
         },
         "mean": 7.96,
-        "num_list_users": 11376,
+        "num_list_users": 11564,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1411,8 +1412,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1413\/159862.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1413\/159862l.jpg"
         },
-        "mean": 5.51,
-        "num_list_users": 10830,
+        "mean": 5.48,
+        "num_list_users": 10984,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1431,7 +1432,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1008\/98996l.jpg"
         },
         "mean": 6.16,
-        "num_list_users": 10678,
+        "num_list_users": 10688,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1446,10 +1447,10 @@
         "id": 57961,
         "title": "Rakuen Tsuihou: Kokoro no Resonance",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1987\/160533.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1987\/160533l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1987\/160533.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1987\/160533l.jpg"
         },
-        "num_list_users": 9700,
+        "num_list_users": 9727,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -1467,8 +1468,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1706\/154944.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1706\/154944l.jpg"
         },
-        "mean": 7.68,
-        "num_list_users": 9644,
+        "mean": 7.67,
+        "num_list_users": 9715,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1486,10 +1487,29 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1719\/160957.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1719\/160957l.jpg"
         },
-        "num_list_users": 9262,
+        "num_list_users": 9407,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 62615,
+        "title": "Tetsuryou! Meet with Tetsudou Musume",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1618\/160107.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1618\/160107l.jpg"
+        },
+        "mean": 6.5,
+        "num_list_users": 9254,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1505,32 +1525,13 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1678\/153148l.jpg"
         },
         "mean": 7.46,
-        "num_list_users": 9134,
+        "num_list_users": 9147,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
         "start_season": {
           "year": 1995,
           "season": "winter"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 62615,
-        "title": "Tetsuryou! Meet with Tetsudou Musume",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1618\/160107.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1618\/160107l.jpg"
-        },
-        "mean": 6.5,
-        "num_list_users": 9115,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
         }
       }
     },
@@ -1543,7 +1544,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/6\/74028l.jpg"
         },
         "mean": 7.11,
-        "num_list_users": 8935,
+        "num_list_users": 8939,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1562,7 +1563,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1751\/160122l.jpg"
         },
         "mean": 5.53,
-        "num_list_users": 8393,
+        "num_list_users": 8537,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -1577,11 +1578,11 @@
         "id": 60597,
         "title": "Da Wang Rao Ming 3",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1298\/158623.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1298\/158623l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1298\/158623.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1298\/158623l.jpg"
         },
-        "mean": 7.91,
-        "num_list_users": 8252,
+        "mean": 7.96,
+        "num_list_users": 8464,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 16,
@@ -1599,8 +1600,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1903\/159928.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1903\/159928l.jpg"
         },
-        "mean": 6.85,
-        "num_list_users": 8180,
+        "mean": 6.83,
+        "num_list_users": 8272,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
@@ -1618,11 +1619,30 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1026\/160012.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1026\/160012l.jpg"
         },
-        "mean": 5.61,
-        "num_list_users": 8057,
+        "mean": 5.6,
+        "num_list_users": 8186,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64298,
+        "title": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1195\/159258.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1195\/159258l.jpg"
+        },
+        "mean": 6.88,
+        "num_list_users": 8062,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 8,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1638,31 +1658,12 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1394\/145458l.jpg"
         },
         "mean": 6.83,
-        "num_list_users": 8029,
+        "num_list_users": 8059,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
         "start_season": {
           "year": 2023,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64298,
-        "title": "Hitozukiai ga Nigate na Miboujin no Yukionna-san to Noroi no Yubiwa",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1195\/159258.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1195\/159258l.jpg"
-        },
-        "mean": 6.87,
-        "num_list_users": 7888,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 8,
-        "start_season": {
-          "year": 2026,
           "season": "fall"
         }
       }
@@ -1676,7 +1677,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1533\/146981l.jpg"
         },
         "mean": 7.6,
-        "num_list_users": 7505,
+        "num_list_users": 7514,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1694,7 +1695,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1700\/160746.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1700\/160746l.jpg"
         },
-        "num_list_users": 6925,
+        "num_list_users": 6994,
         "media_type": "ona",
         "status": "not_yet_aired",
         "num_episodes": 8,
@@ -1713,7 +1714,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1782\/158664l.jpg"
         },
         "mean": 6.68,
-        "num_list_users": 6881,
+        "num_list_users": 6988,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1732,7 +1733,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1498\/159767l.jpg"
         },
         "mean": 5.67,
-        "num_list_users": 6571,
+        "num_list_users": 6701,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 8,
@@ -1750,8 +1751,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1856\/143246.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1856\/143246l.jpg"
         },
-        "mean": 7.48,
-        "num_list_users": 6171,
+        "mean": 7.52,
+        "num_list_users": 6217,
         "media_type": "ova",
         "status": "finished_airing",
         "num_episodes": 26,
@@ -1769,8 +1770,27 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1465\/153763.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1465\/153763l.jpg"
         },
-        "mean": 5.49,
-        "num_list_users": 5913,
+        "mean": 5.47,
+        "num_list_users": 6002,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65009,
+        "title": "Aoki Denshou Welsh & Shedar",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1360\/160091.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1360\/160091l.jpg"
+        },
+        "mean": 6.28,
+        "num_list_users": 5654,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1788,29 +1808,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1974\/160684.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1974\/160684l.jpg"
         },
-        "num_list_users": 5439,
+        "num_list_users": 5643,
         "media_type": "movie",
         "status": "currently_airing",
         "num_episodes": 2,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65009,
-        "title": "Aoki Denshou Welsh & Shedar",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1360\/160091.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1360\/160091l.jpg"
-        },
-        "mean": 6.3,
-        "num_list_users": 5395,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1825,11 +1826,30 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1827\/160110.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1827\/160110l.jpg"
         },
-        "mean": 6.51,
-        "num_list_users": 5211,
+        "mean": 6.53,
+        "num_list_users": 5256,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64344,
+        "title": "Juuou Mujin Dandivine",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1496\/160013.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1496\/160013l.jpg"
+        },
+        "mean": 5.27,
+        "num_list_users": 5229,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -1845,31 +1865,12 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1902\/111797l.jpg"
         },
         "mean": 6.83,
-        "num_list_users": 5179,
+        "num_list_users": 5186,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
         "start_season": {
           "year": 1988,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64344,
-        "title": "Juuou Mujin Dandivine",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1496\/160013.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1496\/160013l.jpg"
-        },
-        "mean": 5.3,
-        "num_list_users": 5108,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
           "season": "fall"
         }
       }
@@ -1882,8 +1883,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1080\/160621.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1080\/160621l.jpg"
         },
-        "mean": 6.75,
-        "num_list_users": 4831,
+        "mean": 6.98,
+        "num_list_users": 4942,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -1901,8 +1902,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1800\/159261.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1800\/159261l.jpg"
         },
-        "mean": 5.95,
-        "num_list_users": 4270,
+        "mean": 5.96,
+        "num_list_users": 4334,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1921,7 +1922,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1686\/149949l.jpg"
         },
         "mean": 6.43,
-        "num_list_users": 4221,
+        "num_list_users": 4224,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1940,7 +1941,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1552\/119871l.jpg"
         },
         "mean": 5.55,
-        "num_list_users": 3994,
+        "num_list_users": 3998,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1958,8 +1959,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1705\/158571.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1705\/158571l.jpg"
         },
-        "mean": 6.58,
-        "num_list_users": 3719,
+        "mean": 6.59,
+        "num_list_users": 3728,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -1974,11 +1975,11 @@
         "id": 62534,
         "title": "Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1529\/159518.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1529\/159518l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1529\/159518.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1529\/159518l.jpg"
         },
         "mean": 6.62,
-        "num_list_users": 3605,
+        "num_list_users": 3646,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 13,
@@ -1996,8 +1997,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1135\/159762.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1135\/159762l.jpg"
         },
-        "mean": 5.47,
-        "num_list_users": 3462,
+        "mean": 5.46,
+        "num_list_users": 3510,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2015,7 +2016,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1008\/113384.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1008\/113384l.jpg"
         },
-        "num_list_users": 3308,
+        "num_list_users": 3310,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2034,7 +2035,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1072\/154254l.jpg"
         },
         "mean": 6.36,
-        "num_list_users": 2604,
+        "num_list_users": 2607,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2052,8 +2053,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1315\/159864.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1315\/159864l.jpg"
         },
-        "mean": 6.78,
-        "num_list_users": 2520,
+        "mean": 6.79,
+        "num_list_users": 2539,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -2072,7 +2073,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/6\/72182l.jpg"
         },
         "mean": 5.8,
-        "num_list_users": 2186,
+        "num_list_users": 2185,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2090,8 +2091,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1432\/160506.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1432\/160506l.jpg"
         },
-        "mean": 6.3,
-        "num_list_users": 1788,
+        "mean": 6.28,
+        "num_list_users": 1938,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 12,
@@ -2109,7 +2110,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/2\/28900.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/2\/28900l.jpg"
         },
-        "num_list_users": 1699,
+        "num_list_users": 1698,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2127,8 +2128,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1705\/155680.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1705\/155680l.jpg"
         },
-        "mean": 6.13,
-        "num_list_users": 1587,
+        "mean": 6.17,
+        "num_list_users": 1597,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2140,14 +2141,33 @@
     },
     {
       "node": {
+        "id": 65599,
+        "title": "Evergreen",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1619\/161464.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1619\/161464l.jpg"
+        },
+        "mean": 7.27,
+        "num_list_users": 1518,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 64445,
         "title": "Xian Ni Movie: Shi Xian Zhi Zhan",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1511\/158622.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1511\/158622l.jpg"
         },
-        "mean": 8.13,
-        "num_list_users": 1456,
+        "mean": 8.15,
+        "num_list_users": 1475,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -2165,8 +2185,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1507\/160878.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1507\/160878l.jpg"
         },
-        "mean": 7.91,
-        "num_list_users": 1351,
+        "mean": 8.12,
+        "num_list_users": 1437,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -2184,8 +2204,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1380\/159150.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1380\/159150l.jpg"
         },
-        "mean": 6.77,
-        "num_list_users": 1279,
+        "mean": 6.75,
+        "num_list_users": 1297,
         "media_type": "tv",
         "status": "finished_airing",
         "num_episodes": 3,
@@ -2203,7 +2223,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1105\/90503.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1105\/90503l.jpg"
         },
-        "mean": 6.04,
+        "mean": 6.05,
         "num_list_users": 1272,
         "media_type": "tv",
         "status": "currently_airing",
@@ -2216,13 +2236,32 @@
     },
     {
       "node": {
+        "id": 65119,
+        "title": "Maomao no Hitorigoto 3rd Season",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1870\/160412.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1870\/160412l.jpg"
+        },
+        "mean": 6.75,
+        "num_list_users": 1175,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 12,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 38776,
         "title": "Manul no Yuube",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1980\/96936.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1980\/96936l.jpg"
         },
-        "num_list_users": 1165,
+        "num_list_users": 1164,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2240,29 +2279,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1504\/159761.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1504\/159761l.jpg"
         },
-        "num_list_users": 1139,
+        "num_list_users": 1149,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65119,
-        "title": "Maomao no Hitorigoto 3rd Season",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1870\/160412.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1870\/160412l.jpg"
-        },
-        "mean": 6.77,
-        "num_list_users": 1118,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 12,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -2277,7 +2297,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1676\/160591.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1676\/160591l.jpg"
         },
-        "num_list_users": 1103,
+        "num_list_users": 1134,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 3,
@@ -2289,32 +2309,13 @@
     },
     {
       "node": {
-        "id": 62990,
-        "title": "Zhu Xian: Zuizhong Ji",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1754\/159363.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1754\/159363l.jpg"
-        },
-        "mean": 7.25,
-        "num_list_users": 1059,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 26,
-        "start_season": {
-          "year": 2026,
-          "season": "summer"
-        }
-      }
-    },
-    {
-      "node": {
         "id": 62717,
         "title": "Wu Dong Qian Kun 7th Season",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1693\/158641.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1693\/158641l.jpg"
         },
-        "num_list_users": 1056,
+        "num_list_users": 1111,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 24,
@@ -2332,8 +2333,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1012\/160389.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1012\/160389l.jpg"
         },
-        "mean": 6.66,
-        "num_list_users": 1039,
+        "mean": 6.67,
+        "num_list_users": 1090,
         "media_type": "tv_special",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -2345,13 +2346,32 @@
     },
     {
       "node": {
+        "id": 62990,
+        "title": "Zhu Xian: Zuizhong Ji",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1754\/159363.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1754\/159363l.jpg"
+        },
+        "mean": 7.26,
+        "num_list_users": 1067,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 26,
+        "start_season": {
+          "year": 2026,
+          "season": "summer"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 62958,
         "title": "Zhen Hun Jie 5th Season",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1005\/161347.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1005\/161347l.jpg"
         },
-        "num_list_users": 1034,
+        "num_list_users": 1053,
         "media_type": "ona",
         "status": "not_yet_aired",
         "num_episodes": 30,
@@ -2369,7 +2389,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1433\/134811.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1433\/134811l.jpg"
         },
-        "num_list_users": 959,
+        "num_list_users": 960,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2387,7 +2407,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/9\/50737.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/9\/50737l.jpg"
         },
-        "num_list_users": 890,
+        "num_list_users": 892,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2406,7 +2426,7 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1105\/152259l.jpg"
         },
         "mean": 6.82,
-        "num_list_users": 805,
+        "num_list_users": 807,
         "media_type": "pv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2424,62 +2444,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1813\/158609.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1813\/158609l.jpg"
         },
-        "num_list_users": 800,
-        "media_type": "ona",
-        "status": "finished_airing",
-        "num_episodes": 16,
-        "start_season": {
-          "year": 2026,
-          "season": "summer"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 62734,
-        "title": "Lingjing Xingzhe",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1576\/159454.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1576\/159454l.jpg"
-        },
-        "num_list_users": 776,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 24,
-        "start_season": {
-          "year": 2026,
-          "season": "summer"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65167,
-        "title": "Kanojo no Tomodachi Mini Anime Gekijou",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1958\/160505.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1958\/160505l.jpg"
-        },
-        "mean": 5.91,
-        "num_list_users": 762,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 12,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 61649,
-        "title": "Caishen Dou Zhanlong",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1454\/156919.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1454\/156919l.jpg"
-        },
-        "num_list_users": 742,
+        "num_list_users": 807,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 16,
@@ -2497,7 +2462,120 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1568\/159835.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1568\/159835l.jpg"
         },
-        "num_list_users": 721,
+        "num_list_users": 798,
+        "media_type": "ova",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 62734,
+        "title": "Lingjing Xingzhe",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1576\/159454.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1576\/159454l.jpg"
+        },
+        "mean": 6.9,
+        "num_list_users": 795,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 24,
+        "start_season": {
+          "year": 2026,
+          "season": "summer"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65167,
+        "title": "Kanojo no Tomodachi Mini Anime Gekijou",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1958\/160505.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1958\/160505l.jpg"
+        },
+        "mean": 5.81,
+        "num_list_users": 788,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 12,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65038,
+        "title": "Otonari no Nie",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1752\/160192.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1752\/160192l.jpg"
+        },
+        "mean": 6.53,
+        "num_list_users": 761,
+        "media_type": "ova",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 61649,
+        "title": "Caishen Dou Zhanlong",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1454\/156919.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1454\/156919l.jpg"
+        },
+        "mean": 6.54,
+        "num_list_users": 754,
+        "media_type": "ona",
+        "status": "finished_airing",
+        "num_episodes": 16,
+        "start_season": {
+          "year": 2026,
+          "season": "summer"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 59637,
+        "title": "Huowang",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1009\/161523.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1009\/161523l.jpg"
+        },
+        "num_list_users": 707,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 18,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64729,
+        "title": "Hitori Tsuma",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1634\/159393.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1634\/159393l.jpg"
+        },
+        "mean": 6.32,
+        "num_list_users": 700,
         "media_type": "ova",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2527,16 +2605,15 @@
     },
     {
       "node": {
-        "id": 64729,
-        "title": "Hitori Tsuma",
+        "id": 65325,
+        "title": "Karada ni Ii Otoko",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1634\/159393.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1634\/159393l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1524\/161506.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1524\/161506l.jpg"
         },
-        "mean": 6.38,
-        "num_list_users": 671,
-        "media_type": "ova",
-        "status": "currently_airing",
+        "num_list_users": 639,
+        "media_type": "ona",
+        "status": "not_yet_aired",
         "num_episodes": 0,
         "start_season": {
           "year": 2026,
@@ -2552,26 +2629,8 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1630\/160103.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1630\/160103l.jpg"
         },
-        "num_list_users": 625,
+        "num_list_users": 633,
         "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65038,
-        "title": "Otonari no Nie",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1752\/160192.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1752\/160192l.jpg"
-        },
-        "num_list_users": 619,
-        "media_type": "ova",
         "status": "currently_airing",
         "num_episodes": 0,
         "start_season": {
@@ -2588,28 +2647,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1205\/153676.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1205\/153676l.jpg"
         },
-        "num_list_users": 613,
+        "num_list_users": 621,
         "media_type": "ona",
         "status": "not_yet_aired",
         "num_episodes": 26,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 60598,
-        "title": "Da Li Si Rizhi 3rd Season",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1159\/160741.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1159\/160741l.jpg"
-        },
-        "num_list_users": 589,
-        "media_type": "ona",
-        "status": "finished_airing",
-        "num_episodes": 16,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -2624,10 +2665,28 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1808\/160181.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1808\/160181l.jpg"
         },
-        "num_list_users": 579,
+        "num_list_users": 613,
         "media_type": "ova",
         "status": "not_yet_aired",
         "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 60598,
+        "title": "Da Li Si Rizhi 3rd Season",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1159\/160741.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1159\/160741l.jpg"
+        },
+        "num_list_users": 603,
+        "media_type": "ona",
+        "status": "finished_airing",
+        "num_episodes": 16,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -2654,6 +2713,78 @@
     },
     {
       "node": {
+        "id": 62218,
+        "title": "Daxia Shou Mu Ren",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1790\/160205.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1790\/160205l.jpg"
+        },
+        "num_list_users": 570,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 59,
+        "start_season": {
+          "year": 2026,
+          "season": "summer"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65072,
+        "title": "Luo Xiaohei Zhanji: Xueqian Pian",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1471\/160260.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1471\/160260l.jpg"
+        },
+        "num_list_users": 570,
+        "media_type": "ona",
+        "status": "finished_airing",
+        "num_episodes": 6,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64884,
+        "title": "Ochiru Part Tsuma Toshishita: Otoko to no Jouji ni Oboreta Hate ni...",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1225\/159782.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1225\/159782l.jpg"
+        },
+        "num_list_users": 569,
+        "media_type": "ova",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64823,
+        "title": "Kajitsu The Animation",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1997\/160228.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1997\/160228l.jpg"
+        },
+        "num_list_users": 564,
+        "media_type": "ova",
+        "status": "not_yet_aired",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 57357,
         "title": "Shuwawan!",
         "main_picture": {
@@ -2672,68 +2803,14 @@
     },
     {
       "node": {
-        "id": 65072,
-        "title": "Luo Xiaohei Zhanji: Xueqian Pian",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1471\/160260.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1471\/160260l.jpg"
-        },
-        "num_list_users": 552,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 6,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 62218,
-        "title": "Daxia Shou Mu Ren",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1790\/160205.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1790\/160205l.jpg"
-        },
-        "num_list_users": 549,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 59,
-        "start_season": {
-          "year": 2026,
-          "season": "summer"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64823,
-        "title": "Kajitsu The Animation",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1997\/160228.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1997\/160228l.jpg"
-        },
-        "num_list_users": 542,
-        "media_type": "ova",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
         "id": 64461,
         "title": "You Shou Yan 6th Season",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1600\/158681.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1600\/158681l.jpg"
         },
-        "mean": 7,
-        "num_list_users": 541,
+        "mean": 7.02,
+        "num_list_users": 548,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 12,
@@ -2745,13 +2822,13 @@
     },
     {
       "node": {
-        "id": 64884,
-        "title": "Ochiru Part Tsuma Toshishita: Otoko to no Jouji ni Oboreta Hate ni...",
+        "id": 65020,
+        "title": "Futanari Jinja wa Otome Ochinpo Soudansho",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1225\/159782.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1225\/159782l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1775\/160146.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1775\/160146l.jpg"
         },
-        "num_list_users": 529,
+        "num_list_users": 545,
         "media_type": "ova",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2769,28 +2846,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1443\/159682.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1443\/159682l.jpg"
         },
-        "num_list_users": 524,
+        "num_list_users": 530,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 4,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65020,
-        "title": "Futanari Jinja wa Otome Ochinpo Soudansho",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1775\/160146.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1775\/160146l.jpg"
-        },
-        "num_list_users": 518,
-        "media_type": "ova",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -2805,7 +2864,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1332\/160435.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1332\/160435l.jpg"
         },
-        "num_list_users": 507,
+        "num_list_users": 526,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2859,7 +2918,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1277\/160535.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1277\/160535l.jpg"
         },
-        "num_list_users": 458,
+        "num_list_users": 475,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2877,7 +2936,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1713\/158586.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1713\/158586l.jpg"
         },
-        "num_list_users": 457,
+        "num_list_users": 458,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2889,31 +2948,13 @@
     },
     {
       "node": {
-        "id": 59637,
-        "title": "Huo Wang",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1262\/161411.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1262\/161411l.jpg"
-        },
-        "num_list_users": 441,
-        "media_type": "ona",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
         "id": 64717,
         "title": "Yuusanchi! from Yuu-hachi",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1974\/159260.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1974\/159260l.jpg"
         },
-        "num_list_users": 419,
+        "num_list_users": 424,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2931,7 +2972,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1504\/159679.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1504\/159679l.jpg"
         },
-        "num_list_users": 411,
+        "num_list_users": 418,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2967,7 +3008,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1698\/160701.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1698\/160701l.jpg"
         },
-        "num_list_users": 394,
+        "num_list_users": 405,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -2985,7 +3026,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1551\/159808.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1551\/159808l.jpg"
         },
-        "num_list_users": 390,
+        "num_list_users": 396,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3015,6 +3056,25 @@
     },
     {
       "node": {
+        "id": 65096,
+        "title": "Ninifuni no Niwa",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1731\/160348.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1731\/160348l.jpg"
+        },
+        "mean": 6.47,
+        "num_list_users": 384,
+        "media_type": "movie",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 54667,
         "title": "Mukashibanashi no Oheya: Tsutaetai Nihon Mukashibanashi",
         "main_picture": {
@@ -3033,17 +3093,16 @@
     },
     {
       "node": {
-        "id": 65096,
-        "title": "Ninifuni no Niwa",
+        "id": 65116,
+        "title": "Akuryou Taisan! Onegai! Iro Kamisama",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1731\/160348.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1731\/160348l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1612\/160413.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1612\/160413l.jpg"
         },
-        "mean": 6.43,
-        "num_list_users": 364,
-        "media_type": "movie",
-        "status": "finished_airing",
-        "num_episodes": 1,
+        "num_list_users": 369,
+        "media_type": "ova",
+        "status": "not_yet_aired",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3058,7 +3117,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1032\/160343.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1032\/160343l.jpg"
         },
-        "num_list_users": 358,
+        "num_list_users": 363,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3070,16 +3129,17 @@
     },
     {
       "node": {
-        "id": 65116,
-        "title": "Akuryou Taisan! Onegai! Iro Kamisama",
+        "id": 65097,
+        "title": "AIYOU",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1612\/160413.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1612\/160413l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1900\/160353.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1900\/160353l.jpg"
         },
-        "num_list_users": 346,
-        "media_type": "ova",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
+        "mean": 6.89,
+        "num_list_users": 359,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3095,27 +3155,8 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1424\/160649l.jpg"
         },
         "mean": 6.24,
-        "num_list_users": 342,
+        "num_list_users": 359,
         "media_type": "pv",
-        "status": "finished_airing",
-        "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65097,
-        "title": "AIYOU",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1900\/160353.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1900\/160353l.jpg"
-        },
-        "mean": 6.88,
-        "num_list_users": 339,
-        "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
         "start_season": {
@@ -3144,14 +3185,32 @@
     },
     {
       "node": {
+        "id": 65517,
+        "title": "Da Zhuzai: Nian Fan 3",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1783\/161319.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1783\/161319l.jpg"
+        },
+        "num_list_users": 324,
+        "media_type": "ona",
+        "status": "not_yet_aired",
+        "num_episodes": 52,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 65189,
         "title": "Kumo wo Nuke Kazashimo e Watashi dake",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1474\/160536.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1474\/160536l.jpg"
         },
-        "mean": 6.56,
-        "num_list_users": 308,
+        "mean": 6.57,
+        "num_list_users": 319,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3169,7 +3228,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1958\/160414.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1958\/160414l.jpg"
         },
-        "num_list_users": 301,
+        "num_list_users": 316,
         "media_type": "ova",
         "status": "not_yet_aired",
         "num_episodes": 0,
@@ -3181,68 +3240,14 @@
     },
     {
       "node": {
-        "id": 65517,
-        "title": "Da Zhuzai: Nian Fan 3",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1783\/161319.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1783\/161319l.jpg"
-        },
-        "num_list_users": 298,
-        "media_type": "ona",
-        "status": "not_yet_aired",
-        "num_episodes": 52,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64502,
-        "title": "Chibi Godzilla no Gyakushuu 4th Season",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1791\/158762.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1791\/158762l.jpg"
-        },
-        "num_list_users": 289,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "spring"
-        }
-      }
-    },
-    {
-      "node": {
         "id": 65196,
         "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku Mini Anime",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1771\/160556.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1771\/160556l.jpg"
         },
-        "num_list_users": 289,
+        "num_list_users": 296,
         "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 64430,
-        "title": "Yuruyuru Zukan",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1405\/158562.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1405\/158562l.jpg"
-        },
-        "num_list_users": 285,
-        "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
         "start_season": {
@@ -3260,10 +3265,65 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1174\/160439l.jpg"
         },
         "mean": 6.57,
-        "num_list_users": 284,
+        "num_list_users": 294,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64502,
+        "title": "Chibi Godzilla no Gyakushuu 4th Season",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1791\/158762.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1791\/158762l.jpg"
+        },
+        "num_list_users": 291,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "spring"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65305,
+        "title": "Fortnite Treasure Hunters",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1401\/160838.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1401\/160838l.jpg"
+        },
+        "mean": 6.19,
+        "num_list_users": 288,
+        "media_type": "pv",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 64430,
+        "title": "Yuruyuru Zukan",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1405\/158562.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1405\/158562l.jpg"
+        },
+        "num_list_users": 287,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3278,7 +3338,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1158\/160810.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1158\/160810l.jpg"
         },
-        "num_list_users": 278,
+        "num_list_users": 286,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3290,17 +3350,16 @@
     },
     {
       "node": {
-        "id": 65305,
-        "title": "Fortnite Treasure Hunters",
+        "id": 65234,
+        "title": "Hitozuma to Netorare Ryokou",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1401\/160838.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1401\/160838l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1503\/160652.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1503\/160652l.jpg"
         },
-        "mean": 6.21,
-        "num_list_users": 277,
-        "media_type": "pv",
-        "status": "finished_airing",
-        "num_episodes": 1,
+        "num_list_users": 268,
+        "media_type": "ova",
+        "status": "not_yet_aired",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3315,31 +3374,13 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1205\/158940.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1205\/158940l.jpg"
         },
-        "num_list_users": 255,
+        "num_list_users": 259,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 52,
         "start_season": {
           "year": 2026,
           "season": "summer"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65234,
-        "title": "Hitozuma to Netorare Ryokou",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1503\/160652.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1503\/160652l.jpg"
-        },
-        "num_list_users": 245,
-        "media_type": "ova",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
         }
       }
     },
@@ -3352,8 +3393,44 @@
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1547\/160484l.jpg"
         },
         "mean": 6.19,
-        "num_list_users": 235,
+        "num_list_users": 244,
         "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65615,
+        "title": "Ninja Skooler Pilot Film",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1991\/161490.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1991\/161490l.jpg"
+        },
+        "num_list_users": 244,
+        "media_type": "ona",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65444,
+        "title": "Orochi: Seventh Echoes Pilot Film",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1363\/161148.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1363\/161148l.jpg"
+        },
+        "num_list_users": 240,
+        "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 1,
         "start_season": {
@@ -3370,43 +3447,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1853\/160049.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1853\/160049l.jpg"
         },
-        "num_list_users": 227,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65444,
-        "title": "Orochi: Seventh Echoes Pilot Film",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1363\/161148.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1363\/161148l.jpg"
-        },
-        "num_list_users": 213,
-        "media_type": "ona",
-        "status": "finished_airing",
-        "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65007,
-        "title": "Mazenchu",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1929\/160087.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1929\/160087l.jpg"
-        },
-        "num_list_users": 207,
+        "num_list_users": 228,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3424,10 +3465,28 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1702\/160446.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1702\/160446l.jpg"
         },
-        "num_list_users": 207,
+        "num_list_users": 213,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 14,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65007,
+        "title": "Mazenchu",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1929\/160087.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1929\/160087l.jpg"
+        },
+        "num_list_users": 211,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3460,7 +3519,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1431\/159714.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1431\/159714l.jpg"
         },
-        "num_list_users": 198,
+        "num_list_users": 199,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3478,8 +3537,44 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1841\/161281.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1841\/161281l.jpg"
         },
-        "num_list_users": 182,
+        "num_list_users": 192,
         "media_type": "pv",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65343,
+        "title": "Beach Therapy",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1015\/160928.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1015\/160928l.jpg"
+        },
+        "num_list_users": 187,
+        "media_type": "ona",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65497,
+        "title": "MARO17: Ichizu ni Migake Kokoro mo Karada mo",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1419\/161273.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1419\/161273l.jpg"
+        },
+        "num_list_users": 181,
+        "media_type": "cm",
         "status": "finished_airing",
         "num_episodes": 1,
         "start_season": {
@@ -3526,34 +3621,16 @@
     },
     {
       "node": {
-        "id": 65497,
-        "title": "MARO17: Ichizu ni Migake Kokoro mo Karada mo",
+        "id": 65529,
+        "title": "San Ti Duanpian Ji: Pingxing Zhi Jing",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1419\/161273.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1419\/161273l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1931\/161343.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1931\/161343l.jpg"
         },
         "num_list_users": 172,
-        "media_type": "cm",
-        "status": "finished_airing",
-        "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 63823,
-        "title": "Punirunes: Puni 4",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1063\/159391.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1063\/159391l.jpg"
-        },
-        "num_list_users": 168,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
+        "media_type": "ona",
+        "status": "not_yet_aired",
+        "num_episodes": 6,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3568,7 +3645,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1504\/159912.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1504\/159912l.jpg"
         },
-        "num_list_users": 167,
+        "num_list_users": 171,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3580,16 +3657,16 @@
     },
     {
       "node": {
-        "id": 65343,
-        "title": "Beach Therapy",
+        "id": 63823,
+        "title": "Punirunes: Puni 4",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1015\/160928.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1015\/160928l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1063\/159391.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1063\/159391l.jpg"
         },
-        "num_list_users": 167,
-        "media_type": "ona",
-        "status": "finished_airing",
-        "num_episodes": 1,
+        "num_list_users": 170,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3604,7 +3681,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1505\/154780.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1505\/154780l.jpg"
         },
-        "num_list_users": 165,
+        "num_list_users": 166,
         "media_type": "movie",
         "status": "not_yet_aired",
         "num_episodes": 1,
@@ -3622,28 +3699,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1205\/160547.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1205\/160547l.jpg"
         },
-        "num_list_users": 154,
+        "num_list_users": 159,
         "media_type": "pv",
         "status": "finished_airing",
         "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65529,
-        "title": "San Ti Duanpian Ji: Pingxing Zhi Jing",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1931\/161343.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1931\/161343l.jpg"
-        },
-        "num_list_users": 154,
-        "media_type": "ona",
-        "status": "not_yet_aired",
-        "num_episodes": 6,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -3658,7 +3717,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1186\/160560.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1186\/160560l.jpg"
         },
-        "num_list_users": 147,
+        "num_list_users": 155,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 10,
@@ -3676,7 +3735,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1837\/159470.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1837\/159470l.jpg"
         },
-        "num_list_users": 145,
+        "num_list_users": 148,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3694,7 +3753,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1162\/160529.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1162\/160529l.jpg"
         },
-        "num_list_users": 141,
+        "num_list_users": 142,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3712,7 +3771,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1913\/160685.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1913\/160685l.jpg"
         },
-        "num_list_users": 137,
+        "num_list_users": 139,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3730,7 +3789,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1166\/160929.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1166\/160929l.jpg"
         },
-        "num_list_users": 125,
+        "num_list_users": 138,
         "media_type": "ona",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3748,7 +3807,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1111\/160688.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1111\/160688l.jpg"
         },
-        "num_list_users": 121,
+        "num_list_users": 126,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3766,7 +3825,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1471\/160975.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1471\/160975l.jpg"
         },
-        "num_list_users": 112,
+        "num_list_users": 117,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3784,7 +3843,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1052\/160537.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1052\/160537l.jpg"
         },
-        "num_list_users": 109,
+        "num_list_users": 112,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3802,7 +3861,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1858\/159165.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1858\/159165l.jpg"
         },
-        "num_list_users": 107,
+        "num_list_users": 108,
         "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3817,10 +3876,10 @@
         "id": 65130,
         "title": "My Bad",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1164\/160426.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1164\/160426l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1297\/160445.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1297\/160445l.jpg"
         },
-        "num_list_users": 106,
+        "num_list_users": 108,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3838,7 +3897,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1326\/160763.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1326\/160763l.jpg"
         },
-        "num_list_users": 105,
+        "num_list_users": 107,
         "media_type": "ona",
         "status": "currently_airing",
         "num_episodes": 0,
@@ -3856,7 +3915,25 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1625\/160472.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1625\/160472l.jpg"
         },
-        "num_list_users": 104,
+        "num_list_users": 105,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65282,
+        "title": "Hatenai Tabi",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1671\/160756.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1671\/160756l.jpg"
+        },
+        "num_list_users": 103,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3874,7 +3951,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1539\/160651.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1539\/160651l.jpg"
         },
-        "num_list_users": 100,
+        "num_list_users": 102,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3886,11 +3963,11 @@
     },
     {
       "node": {
-        "id": 65282,
-        "title": "Hatenai Tabi",
+        "id": 65464,
+        "title": "Metamorphose (Music)",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1671\/160756.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1671\/160756l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1305\/161200.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1305\/161200l.jpg"
         },
         "num_list_users": 100,
         "media_type": "music",
@@ -3910,25 +3987,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1887\/160485.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1887\/160485l.jpg"
         },
-        "num_list_users": 95,
-        "media_type": "music",
-        "status": "finished_airing",
-        "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65296,
-        "title": "Emerald (2026)",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1081\/160804.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1081\/160804l.jpg"
-        },
-        "num_list_users": 92,
+        "num_list_users": 98,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3946,7 +4005,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1894\/160724.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1894\/160724l.jpg"
         },
-        "num_list_users": 91,
+        "num_list_users": 97,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -3958,13 +4017,31 @@
     },
     {
       "node": {
-        "id": 65464,
-        "title": "Metamorphose (Music)",
+        "id": 65568,
+        "title": "Sakura Saku Chiru Hanabira",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1305\/161200.webp",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1305\/161200l.webp"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1426\/161455.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1426\/161455l.jpg"
         },
-        "num_list_users": 89,
+        "num_list_users": 95,
+        "media_type": "ova",
+        "status": "not_yet_aired",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65296,
+        "title": "Emerald (2026)",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1081\/160804.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1081\/160804l.jpg"
+        },
+        "num_list_users": 92,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -4012,16 +4089,52 @@
     },
     {
       "node": {
+        "id": 65425,
+        "title": "Oyatsushiba",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1656\/161011.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1656\/161011l.jpg"
+        },
+        "num_list_users": 78,
+        "media_type": "ona",
+        "status": "currently_airing",
+        "num_episodes": 20,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
         "id": 65176,
         "title": "Star Trace",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1884\/160514.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1884\/160514l.jpg"
         },
-        "num_list_users": 76,
+        "num_list_users": 77,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65466,
+        "title": "Pop Pap Polters",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1372\/161204.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1372\/161204l.jpg"
+        },
+        "num_list_users": 77,
+        "media_type": "tv",
+        "status": "currently_airing",
+        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -4036,7 +4149,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1833\/160358.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1833\/160358l.jpg"
         },
-        "num_list_users": 74,
+        "num_list_users": 75,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -4054,28 +4167,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1867\/160581.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1867\/160581l.jpg"
         },
-        "num_list_users": 72,
+        "num_list_users": 73,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65425,
-        "title": "Oyatsushiba",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1656\/161011.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1656\/161011l.jpg"
-        },
-        "num_list_users": 71,
-        "media_type": "ona",
-        "status": "currently_airing",
-        "num_episodes": 20,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -4102,31 +4197,13 @@
     },
     {
       "node": {
-        "id": 65466,
-        "title": "Pop Pap Polters",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1372\/161204.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1372\/161204l.jpg"
-        },
-        "num_list_users": 65,
-        "media_type": "tv",
-        "status": "currently_airing",
-        "num_episodes": 0,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
         "id": 65224,
         "title": "Fukai desu!",
         "main_picture": {
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1490\/160639.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1490\/160639l.jpg"
         },
-        "num_list_users": 60,
+        "num_list_users": 62,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -4162,28 +4239,10 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1751\/160855.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1751\/160855l.jpg"
         },
-        "num_list_users": 53,
+        "num_list_users": 54,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
-        "start_season": {
-          "year": 2026,
-          "season": "fall"
-        }
-      }
-    },
-    {
-      "node": {
-        "id": 65422,
-        "title": "Wondering Mate",
-        "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/161005.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/161005l.jpg"
-        },
-        "num_list_users": 45,
-        "media_type": "ona",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -4198,10 +4257,46 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1253\/161242.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1253\/161242l.jpg"
         },
-        "num_list_users": 45,
+        "num_list_users": 54,
         "media_type": "tv",
         "status": "currently_airing",
         "num_episodes": 4,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65422,
+        "title": "Wondering Mate",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/161005.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1565\/161005l.jpg"
+        },
+        "num_list_users": 46,
+        "media_type": "ona",
+        "status": "not_yet_aired",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65609,
+        "title": "Apicchaumon",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1248\/161480.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1248\/161480l.jpg"
+        },
+        "num_list_users": 43,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -4216,7 +4311,7 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1791\/161313.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1791\/161313l.jpg"
         },
-        "num_list_users": 35,
+        "num_list_users": 40,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -4228,16 +4323,16 @@
     },
     {
       "node": {
-        "id": 65568,
-        "title": "Sakura Saku Chiru Hanabira",
+        "id": 65618,
+        "title": "The Lost Seasons",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1426\/161455.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1426\/161455l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1424\/161514.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1424\/161514l.jpg"
         },
-        "num_list_users": 31,
-        "media_type": "ova",
-        "status": "not_yet_aired",
-        "num_episodes": 0,
+        "num_list_users": 38,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
         "start_season": {
           "year": 2026,
           "season": "fall"
@@ -4246,13 +4341,31 @@
     },
     {
       "node": {
-        "id": 65589,
-        "title": "Frypan DJ!",
+        "id": 65606,
+        "title": "Pulse (2026)",
         "main_picture": {
-          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1885\/161451.jpg",
-          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1885\/161451l.jpg"
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1866\/161473.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1866\/161473l.jpg"
         },
-        "num_list_users": 7,
+        "num_list_users": 33,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65594,
+        "title": "Halo (2026)",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1172\/161457.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1172\/161457l.jpg"
+        },
+        "num_list_users": 32,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -4270,7 +4383,43 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1057\/161452.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1057\/161452l.jpg"
         },
-        "num_list_users": 7,
+        "num_list_users": 22,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65605,
+        "title": "Shinkalion Trads",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1505\/161472.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1505\/161472l.jpg"
+        },
+        "num_list_users": 22,
+        "media_type": "ona",
+        "status": "not_yet_aired",
+        "num_episodes": 0,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65589,
+        "title": "Frypan DJ!",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1885\/161451.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1885\/161451l.jpg"
+        },
+        "num_list_users": 21,
         "media_type": "music",
         "status": "finished_airing",
         "num_episodes": 1,
@@ -4288,8 +4437,44 @@
           "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1698\/161453.jpg",
           "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1698\/161453l.jpg"
         },
-        "num_list_users": 7,
+        "num_list_users": 20,
         "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65546,
+        "title": "Surprise Box",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1282\/161373.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1282\/161373l.jpg"
+        },
+        "num_list_users": 5,
+        "media_type": "music",
+        "status": "finished_airing",
+        "num_episodes": 1,
+        "start_season": {
+          "year": 2026,
+          "season": "fall"
+        }
+      }
+    },
+    {
+      "node": {
+        "id": 65629,
+        "title": "Ave Mujica Manner Kouza Gekijou",
+        "main_picture": {
+          "medium": "https:\/\/cdn.myanimelist.net\/images\/anime\/1239\/161534.jpg",
+          "large": "https:\/\/cdn.myanimelist.net\/images\/anime\/1239\/161534l.jpg"
+        },
+        "num_list_users": 4,
+        "media_type": "movie",
         "status": "finished_airing",
         "num_episodes": 1,
         "start_season": {
